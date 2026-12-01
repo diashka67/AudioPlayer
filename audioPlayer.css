@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    padding: 40px 15px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(#ffc2d9, #fff0f6);
+    min-height: 100vh;
+}
+
+/* розовая карточка с белым текстом */
+.player-card {
+    max-width: 380px;
+    margin: 0 auto;
+    padding: 30px 25px;
+    background: linear-gradient(#ff7eb3, #ff4d94);
+    border-radius: 30px;
+    box-shadow: 0 10px 25px rgba(255, 77, 148, 0.4);
+    color: #fff;
+    text-align: center;
+}
+
+h1, h2 {
+    margin-top: 0;
+}
+
+.hidden {
+    display: none;
+}
+
+/* все кнопки круглые, полупрозрачные */
+button, a {
+    cursor: pointer;
+    font-size: 15px;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 16px;
+    background-color: rgba(255, 255, 255, 0.3);
+    color: #fff;
+    text-decoration: none;
+}
+
+button:hover, a:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+/* список треков */
+.track {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.track:hover {
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.track img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #fff;
+}
+
+.track p {
+    margin: 0;
+}
+
+/* круглая обложка */
+.cover {
+    display: block;
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    object-fit: cover;
+    background-color: #ffd1e3;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* ползунок перемотки */
+.progress {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.progress input {
+    flex: 1;
+}
+
+/* кнопки play и pause белые */
+#playBtn,
+#pauseBtn {
+    background-color: #fff;
+    color: #ff4d94;
+    font-weight: bold;
+}
+
+#playBtn:hover,
+#pauseBtn:hover {
+    background-color: #ffe0ec;
+}
+
+input[type="range"] {
+    accent-color: #fff;
+}
+
+/* текст песни в белом блоке */
+#lyricsText {
+    padding: 12px;
+    background-color: #fff;
+    color: #a3245a;
+    border-radius: 15px;
+    white-space: pre-line;
+    text-align: left;
+}

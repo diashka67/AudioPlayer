@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Player</title>
+    <link rel="stylesheet" href="audioPlayer.css">
+</head>
+<body>
+
+    <div class="player-card">
+
+        <!-- 1й блок: список треков -->
+        <div id="listBlock">
+            <h1>Audio Player</h1>
+            <div id="trackList"></div>
+        </div>
+
+        <!-- 2й блок: плеер -->
+        <div id="playerBlock" class="hidden">
+            <button id="backBtn">← К списку</button>
+
+            <img id="coverImg" class="cover" alt="">
+            <h2 id="trackTitle"></h2>
+            <p id="trackArtist"></p>
+
+            <div class="progress">
+                <span id="currentTime">0:00</span>
+                <input type="range" id="progress" min="0" max="100" value="0">
+                <span id="duration">0:00</span>
+            </div>
+
+            <div class="controls">
+                <button id="shuffleBtn">Shake</button>
+                <button id="prevBtn">⏮</button>
+                <button id="playBtn">▶</button>
+                <button id="pauseBtn">⏸</button>
+                <button id="nextBtn">⏭</button>
+            </div>
+
+            <p>
+                Громкость
+                <input type="range" id="volume" min="0" max="1" step="0.1" value="0.5">
+            </p>
+
+            <button id="lyricsBtn">Текст песни</button>
+            <a id="downloadLink">Скачать</a>
+
+            <p id="lyricsText" class="hidden"></p>
+        </div>
+
+    </div>
+
+    <audio id="audio"></audio>
+
+    <script src="audioPlayer.js"></script>
+</body>
+</html>
